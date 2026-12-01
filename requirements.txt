@@ -1,0 +1,29 @@
+# Python dependencies for Local RAG Manager.
+# OpenCode CLI is installed separately from its official Linux installer.
+# Install PyTorch through the manager to select a CPU or CUDA build. For manual
+# installation, use the matching wheel index from the official PyTorch selector.
+
+# PyTorch and embedding model
+torch
+torchvision
+torchaudio
+sentence-transformers
+
+# Vector and keyword search
+chromadb
+rank-bm25
+
+# Document parsing and data utilities
+markdown-it-py
+python-frontmatter
+pypdf
+tiktoken
+numpy
+tqdm
+PyYAML
+Pillow
+
+# Model Context Protocol server for OpenCode integration
+mcp<2
+
+
